@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Temaer – Sebastian</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header class="top-bar fade-in">
+      <div class="burger" onclick="toggleMenu()">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+
+      <nav class="top-nav">
+        <a href="index.html">Forside</a>
+        <a href="temaer.html" class="active">Temaer</a>
+        <a href="om-mig.html">Om mig</a>
+        <a href="kontakt.html">Kontakt</a>
+      </nav>
+    </header>
+
+    <div class="wrapper fade-in">
+      <div class="left">
+        <div class="top-label">temaer -</div>
+
+        <div class="title-block">
+          <h2>MINE</h2>
+          <h1>TEMA<span>ER</span></h1>
+        </div>
+
+        <div class="tema-info-boxes">
+          <div class="tema-box">
+            <h2>Tema 1 – Video præsentation</h2>
+            <p>Jeg var ansvarlig for videoredigering, sound design, visual effects og video rendering.</p>
+            <p>ting jeg lærte eller blev bedre til:</p>
+            <ul>
+              <li>CapCut redigering</li>
+              <li>Sound design</li>
+              <li>VFX</li>
+            </ul>
+          </div>
+
+          <div class="tema-box">
+            <h2>Tema 2 – Studiestart prøve</h2>
+            <p>Et prøveprojekt for at vise mine færdigheder ud fra bestemte krav, pågivet komponenter og recurser.</p>
+            <p>ting jeg lærte eller blev bedre til:</p>
+            <ul>
+              <li>HTML & CSS</li>
+              <li>Brug af Grid & Flexbox</li>
+              <li>Responsivt design</li>
+            </ul>
+          </div>
+
+          <div class="tema-box">
+            <h2>Tema 3 – Emnesite</h2>
+            <p>Et selvvalgt emne vi skulle lave om til et emnesite. Jeg valgte at lave en hjemmesie for bilentusiaster.</p>
+            <p>ting jeg lærte eller blev bedre til:</p>
+            <ul>
+              <li>fra ide til færdigt produkt</li>
+              <li>figma, lo-fi og hi-fi</li>
+              <li>links og navigation</li>
+            </ul>
+          </div>
+
+          <div class="tema-box">
+            <h2>Tema 4 – Emergency site</h2>
+            <p>Ikke lavet.</p>
+          </div>
+
+          <div class="tema-box">
+            <h2>Tema 5 – Virksomhedssite</h2>
+            <p>Et projekt om gruppearbejde og webudvikling.</p>
+            <p>ting jeg lærte eller blev bedre til:</p>
+            <ul>
+              <li>Gruppearbejde</li>
+              <li>Webudvikling</li>
+              <li>Projektledelse</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="right">
+        <div class="projects-grid">
+          <a href="https://youtu.be/VKEwmzN45Qg" class="project-card">
+            <img src="billeder/billede-fra-intro.png" alt="" />
+            <div class="project-info">
+              <h2>1) Video præsentation</h2>
+            </div>
+          </a>
+
+          <a href="https://sebastian2700.github.io/min-hjemmeside/forside.html" class="project-card">
+            <img src="billeder/laptop.png" alt="" />
+            <div class="project-info">
+              <h2>2) Studiestart prøve</h2>
+            </div>
+          </a>
+
+          <a href="https://sebastian2700.github.io/Bag-Rattet/index.html" class="project-card">
+            <img src="billeder/bagrattet.png" alt="" />
+            <div class="project-info">
+              <h2>3) Emnesite</h2>
+            </div>
+          </a>
+
+          <a href="#" class="project-card">
+            <img src="billeder/kommersnart.png" alt="" />
+            <div class="project-info">
+              <h2>4) Emergency site</h2>
+            </div>
+          </a>
+
+          <a href="https://daria-projects.github.io/Virksomhedssite/index.html" class="project-card">
+            <img src="billeder/blomsersite.png" alt="" />
+            <div class="project-info">
+              <h2>5) Virksomhedssite</h2>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <footer>© 2026 Sebastian – Portfolio.</footer>
+
+    <script>
+      function toggleMenu() {
+        document.querySelector(".top-nav").classList.toggle("open");
+      }
+    </script>
+  </body>
+</html>

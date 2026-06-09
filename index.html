@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Forside – Sebastian</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header class="top-bar fade-in">
+      <div class="burger" onclick="toggleMenu()">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+
+      <nav class="top-nav">
+        <a href="index.html" class="active">Forside</a>
+        <a href="temaer.html">Temaer</a>
+        <a href="om-mig.html">Om mig</a>
+        <a href="kontakt.html">Kontakt</a>
+      </nav>
+    </header>
+
+    <div class="wrapper fade-in">
+      <div class="left">
+        <div class="top-label">Sebastian Matzon -</div>
+
+        <div class="title-block">
+          <h2>VELKOMMEN TIL min</h2>
+          <h1>port<span>folio</span></h1>
+        </div>
+
+        <p class="subtitle">En "deep dive" i digitalt design og frontend‑udvikling og andre multimediedesign-temaer jeg har lavet, eller været en del af.</p>
+      </div>
+
+      <div class="right">
+        <div class="portrait-frame">
+          <img src="billeder/side-shot.png" alt="Sebastian portræt" />
+        </div>
+      </div>
+    </div>
+
+    <footer>© 2026 Sebastian – Portfolio.</footer>
+
+    <script>
+      function toggleMenu() {
+        document.querySelector(".top-nav").classList.toggle("open");
+      }
+    </script>
+  </body>
+</html>

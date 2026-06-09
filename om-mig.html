@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Om mig – Sebastian</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header class="top-bar fade-in">
+      <div class="burger" onclick="toggleMenu()">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+
+      <nav class="top-nav">
+        <a href="index.html">Forside</a>
+        <a href="temaer.html">Temaer</a>
+        <a href="om-mig.html" class="active">Om mig</a>
+        <a href="kontakt.html">Kontakt</a>
+      </nav>
+    </header>
+
+    <div class="wrapper fade-in">
+      <div class="left">
+        <div class="top-label">om mig -</div>
+
+        <div class="title-block">
+          <h2>HVEM</h2>
+          <h1>ER <span>JEG</span></h1>
+        </div>
+
+        <p class="subtitle">Jeg hedder Sebastian Matzon, og jeg studerer multimediedesign med fokus på digitalt design og frontend‑udvikling.</p>
+
+        <div class="contact-box">
+          <h2>Fun facts</h2>
+          <p><strong>Familie:</strong> Ældste af 4 søskende.</p>
+          <p><strong>Fritid:</strong> PlayStation, tegning og maling.</p>
+          <p><strong>Drøm:</strong> Racerkører.</p>
+          <p><strong>Instagram:</strong> @Simbamatzon</p>
+        </div>
+      </div>
+
+      <div class="right">
+        <div class="portrait-frame">
+          <img src="billeder/side-shot.png" alt="Sebastian portræt" />
+        </div>
+      </div>
+    </div>
+
+    <footer>© 2026 Sebastian – Portfolio.</footer>
+
+    <script>
+      function toggleMenu() {
+        document.querySelector(".top-nav").classList.toggle("open");
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Kontakt – Sebastian</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  </head>
+
+  <body>
+    <header class="top-bar fade-in">
+      <div class="burger" onclick="toggleMenu()">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+
+      <nav class="top-nav">
+        <a href="index.html">Forside</a>
+        <a href="temaer.html">Temaer</a>
+        <a href="om-mig.html">Om mig</a>
+        <a href="kontakt.html" class="active">Kontakt</a>
+      </nav>
+    </header>
+
+    <div class="wrapper fade-in">
+      <div class="left">
+        <div class="top-label">kontakt -</div>
+
+        <div class="title-block">
+          <h2>KONTAKT</h2>
+          <h1>SIG <span>HEJ</span></h1>
+        </div>
+
+        <!-- ⭐ NY FORMULAR ⭐ -->
+        <form id="contactForm" class="contact-form">
+          <input id="name" type="text" placeholder="Personens navn" required />
+          <input id="email" type="email" placeholder="Personens email" required />
+          <textarea id="message" placeholder="Personens besked" required></textarea>
+          <button type="submit">Send</button>
+          <p id="formStatus"></p>
+        </form>
+        <!-- ⭐ SLUT FORMULAR ⭐ -->
+      </div>
+
+      <div class="right">
+        <div class="portrait-frame">
+          <img src="billeder/side-shot.png" alt="Sebastian portræt" />
+        </div>
+      </div>
+    </div>
+
+    <footer>© 2026 Sebastian – Portfolio.</footer>
+
+    <script>
+      function toggleMenu() {
+        document.querySelector(".top-nav").classList.toggle("open");
+      }
+
+      // ⭐ EMAILJS FORM HANDLER ⭐
+      document.getElementById("contactForm").addEventListener("submit", async function (e) {
+        e.preventDefault();
+
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const message = document.getElementById("message").value.trim();
+        const status = document.getElementById("formStatus");
+
+        status.textContent = "Sender besked...";
+
+        emailjs.init("DIN_PUBLIC_KEY_HER");
+
+        emailjs
+          .send("DIN_SERVICE_ID", "DIN_TEMPLATE_ID", {
+            from_name: name,
+            from_email: email,
+            message: message,
+          })
+          .then(() => {
+            status.textContent = "Beskeden er sendt! Tak fordi du skrev.";
+            document.getElementById("contactForm").reset();
+          })
+          .catch(() => {
+            status.textContent = "Der skete en fejl. Prøv igen.";
+          });
+      });
+    </script>
+  </body>
+</html>
